@@ -1,4 +1,8 @@
-## Hi there 👋
+## Selected Projects
+
+- **Project A** — Backend API and internal tooling. Stack: Python, Postgres. Code private.
+- **Project B** — Data pipeline and automation service. Stack: Go, Kafka. Code private.
+- **Project C** — ML prototyping and evaluation scripts. Stack: PyTorch. Code private.
 
 <!--
 **barryyc2k-design/barryyc2k-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
